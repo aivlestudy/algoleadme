@@ -4,8 +4,8 @@ class Solution {
 
         //0은 키패드상 11로
         if(curr==0) curr = 11;
-        else if(currL==0) currL = 11;
-        else if(currR==0) currR = 11;
+        if(currL==0) currL = 11;
+        if(currR==0) currR = 11;
         //행, 열 cnt에 넣기
         cnt[0] = new int[]{(curr-1)/3, (curr-1)%3};
         cnt[1] = new int[]{(currL-1)/3, (currL-1)%3};
@@ -27,30 +27,31 @@ class Solution {
         int currL = 10; //*
         int currR = 12; //#
 
-        for(int i=0; i< numbers.length; i++){
+        for(int i=0; i< numbers.length; i++) {
             int curr = numbers[i];
             //1,4,7이면 L, 이동
-            if(curr==1||curr==4||curr==7){
-                answer+="L";
-                currL=curr;
+            if (curr == 1 || curr == 4 || curr == 7) {
+                answer += "L";
+                currL = curr;
             }
             //3,6,9이면 R, 이동
-            else if(curr==3||curr==6||curr==9){
-                answer+="R";
-                currR=curr;
+            else if (curr == 3 || curr == 6 || curr == 9) {
+                answer += "R";
+                currR = curr;
             }
             //2,5,8,0이면 가까운 순
-            else{
+            else {
                 //같으면
-                int comp = compare(curr,currL,currR);
-                if(comp==1||(comp==0 && hand.equals("left"))){
+                int comp = compare(curr, currL, currR);
+                if(comp==1 || (comp==0 && hand.equals("left"))){
                     answer+="L";
                     currL = curr;
                 }
-                else if(comp=2 || (comp==0 && hand.equals("right")))
+                else{
                     answer+="R";
-                    currR=curr;
+                    currR = curr;
                 }
+
             }
         }
 
