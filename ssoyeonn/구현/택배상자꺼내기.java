@@ -1,10 +1,10 @@
 class Solution {
     public int solution(int n, int w, int num) {
         /*
-            4 3 2 1
-        1 2 3 4 5 6
-        6 5 4 3 2 1
-        1 2 3 4 5 6
+            4 3 2 1 - 4층
+        1 2 3 4 5 6 - 3층
+        6 5 4 3 2 1 - 2층
+        1 2 3 4 5 6 - 1층
         */
 
         int answer;
