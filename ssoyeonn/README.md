@@ -13,3 +13,4 @@
 | 7차시  | 2026.11.30 | [로또의 최고 순위와 최저 순위](https://school.programmers.co.kr/learn/courses/30/lessons/77484) | [#32](https://github.com/aivlestudy/algoleadme/pull/32) |
 | 9차시  | 2026.12.1  |        [신고 결과 받기](https://school.programmers.co.kr/learn/courses/30/lessons/92334)        | [#42](https://github.com/aivlestudy/algoleadme/pull/42) |
 | 10차시 | 2026.12.3  |      [택배 상자 꺼내기](https://school.programmers.co.kr/learn/courses/30/lessons/389478)       | [#43](https://github.com/aivlestudy/algoleadme/pull/43) |
+| 11차시 | 2026.12.6  |          [공원 산책](https://school.programmers.co.kr/learn/courses/30/lessons/172928)          | [#45](https://github.com/aivlestudy/algoleadme/pull/45) |
