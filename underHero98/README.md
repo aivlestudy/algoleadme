@@ -13,3 +13,4 @@
 | 9차시 | 2026.12.02 | [신과 결과 받기](https://school.programmers.co.kr/learn/courses/30/lessons/92334) | [#35](https://github.com/aivlestudy/algoleadme/pull/35) |
 | 10차시 | 2026.12.02 | [택배 상자 꺼내기](https://school.programmers.co.kr/learn/courses/30/lessons/389478) | [#36](https://github.com/aivlestudy/algoleadme/pull/36) |
 | 11차시 | 2026.12.07 | [공원 산책](https://school.programmers.co.kr/learn/courses/30/lessons/172928) | [#47](https://github.com/aivlestudy/algoleadme/pull/47) |
+| 12차시 | 2026.12.07 | [성격 유형 검사하기](https://school.programmers.co.kr/learn/courses/30/lessons/118666) | [#49](https://github.com/aivlestudy/algoleadme/pull/49) |
