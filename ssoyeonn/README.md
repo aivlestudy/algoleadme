@@ -11,3 +11,4 @@
 | 5차시 | 2026.11.24 |         [데이터 분석](https://school.programmers.co.kr/learn/courses/30/lessons/250121)         | [#19](https://github.com/aivlestudy/algoleadme/pull/19) |
 | 6차시 | 2026.11.30 |     [크레인 인형뽑기 게임](https://school.programmers.co.kr/learn/courses/30/lessons/64061)     | [#30](https://github.com/aivlestudy/algoleadme/pull/30) |
 | 7차시 | 2026.11.30 | [로또의 최고 순위와 최저 순위](https://school.programmers.co.kr/learn/courses/30/lessons/77484) | [#32](https://github.com/aivlestudy/algoleadme/pull/32) |
+| 9차시 | 2026.12.1  |        [신고 결과 받기](https://school.programmers.co.kr/learn/courses/30/lessons/92334)        | [#42](https://github.com/aivlestudy/algoleadme/pull/42) |
