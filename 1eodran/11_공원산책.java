@@ -81,3 +81,22 @@ class Solution {
         return answer;
     }
 }
+
+//다음에 다시 풀기
+/*dy = {-1, 1, 0, 0}, dx = {0, 0, -1, 1}    // N, S, W, E 순서
+공원에서 S 찾기 → (y, x)
+
+명령마다:
+    d = "NSWE"에서 방향 글자의 위치
+    n = 칸 수
+    (ny, nx) = (y, x)        // 임시 위치
+    ok = true
+    n번 반복:
+        한 칸 이동: ny += dy[d], nx += dx[d]
+        공원 밖이거나 X면:
+            ok = false
+            멈춤
+    ok가 true면:
+        (y, x) = (ny, nx)    // 진짜 이동
+
+[y, x] 반환*/
