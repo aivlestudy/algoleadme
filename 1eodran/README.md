@@ -15,3 +15,4 @@
 | 11차시 | 2026.12.07 | [공원 산책](https://school.programmers.co.kr/learn/courses/30/lessons/172928) | [#48](https://github.com/aivlestudy/algoleadme/pull/48) |
 | 12차시 | 2026.12.10 | [성격 유형 검사하기](https://school.programmers.co.kr/learn/courses/30/lessons/118666) | [#56](https://github.com/aivlestudy/algoleadme/pull/56) |
 | 13차시 | 2026.12.10 | [유연근무제](https://school.programmers.co.kr/learn/courses/30/lessons/388351) | [#57](https://github.com/aivlestudy/algoleadme/pull/57) |
+| 14차시 | 2026.12.10 | [바탕화면 정리](https://school.programmers.co.kr/learn/courses/30/lessons/161990) | [#58](https://github.com/aivlestudy/algoleadme/pull/58) |
