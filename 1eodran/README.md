@@ -17,3 +17,4 @@
 | 13차시 | 2026.12.10 | [유연근무제](https://school.programmers.co.kr/learn/courses/30/lessons/388351) | [#57](https://github.com/aivlestudy/algoleadme/pull/57) |
 | 14차시 | 2026.12.10 | [바탕화면 정리](https://school.programmers.co.kr/learn/courses/30/lessons/161990) | [#58](https://github.com/aivlestudy/algoleadme/pull/58) |
 | 15차시 | 2026.12.13 | [실패율](https://school.programmers.co.kr/learn/courses/30/lessons/42889) | [#60](https://github.com/aivlestudy/algoleadme/pull/60) |
+| 16차시 | 2026.12.14 | [땅따먹기](https://school.programmers.co.kr/learn/courses/30/lessons/12913) | [#63](https://github.com/aivlestudy/algoleadme/pull/63) |
