@@ -7,3 +7,4 @@
 | 1차시 | 2026.11.23 | [구슬을 나누는 경우의 수](https://school.programmers.co.kr/learn/courses/30/lessons/120840) | [#3](https://github.com/aivlestudy/algoleadme/pull/3) |
 | 2차시 | 2026.11.26  |        [붕대 감기](https://school.programmers.co.kr/learn/courses/30/lessons/250137)        | [#4](https://github.com/aivlestudy/algoleadme/pull/4) 
 | 3차시 | 2026.11.30  |   [크레인 인형뽑기 게임](https://school.programmers.co.kr/learn/courses/30/lessons/64061)   | [#5](https://github.com/aivlestudy/algoleadme/pull/5) |
+| 3차시 | 2026.11.30  | [로또의 최고 순위와 최저 순위](https://school.programmers.co.kr/learn/courses/30/lessons/77484) | [#6](https://github.com/aivlestudy/algoleadme/pull/6) |
